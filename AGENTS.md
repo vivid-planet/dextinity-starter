@@ -260,7 +260,7 @@ Next.js App Router conventions with pages in `app/`
 Greptile often flags the same kind of concern across pull requests. Before addressing a Greptile finding, check whether tooling or a rule in the repo could prevent it in the future:
 
 - an existing ESLint, Stylelint or TypeScript option that isn't enabled yet in `api/`, `admin/` or `site/`
-- a rule in this file, so agents avoid the mistake when writing the code
+- a custom rule in `rules/`, so agents avoid the mistake when writing the code (`npm run install-agent-features` installs it for the agents)
 - a custom rule in `.greptile/config.json`, for concerns that can't be linted and that Greptile should check consistently
 
 If the concern applies to every Dextinity project, propose the rule for `@dextinity/eslint-config` or the coding guidelines in the [Dextinity repository](https://github.com/vivid-planet/dextinity) instead.
