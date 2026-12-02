@@ -1,6 +1,6 @@
 {
     "name": "@dextinity/create-app",
-    "version": "1.273.0",
+    "version": "1.277.0",
     "description": "Command-line interface to create a new Dextinity application",
     "homepage": "https://github.com/vivid-planet/dextinity-starter/tree/main/create-app#readme",
     "bugs": {
@@ -41,8 +41,8 @@
     "devDependencies": {
         "@dextinity/eslint-config": "10.16.0",
         "@tsconfig/node24": "^24.0.6",
-        "@types/node": "^24.19.2",
-        "knip": "^6.46.1",
+        "@types/node": "^24.19.4",
+        "knip": "^6.49.0",
         "npm-run-all2": "^9.1.0",
         "prettier": "^3.10.1",
         "typescript": "^5.9.3"
