@@ -114,7 +114,7 @@
         "jsdom": "^31.0.1",
         "knip": "^6.49.0",
         "npm-run-all2": "^9.1.0",
-        "playwright": "^1.65.1",
+        "playwright": "^1.65.2",
         "prettier": "^3.10.1",
         "rimraf": "^6.1.4",
         "storybook": "^10.6.10",
